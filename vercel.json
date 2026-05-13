@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "buildCommand": "echo 'Python project'",
+  "framework": null,
+  "builds": [
+    {
+      "src": "app.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "app.py"
+    }
+  ]
+}

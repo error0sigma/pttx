@@ -1,0 +1,6 @@
+{
+  "name": "Python PPTX Converter",
+  "description": "Песочница для безопасного выполнения Python-кода и генерации PowerPoint презентаций",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

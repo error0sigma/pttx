@@ -1,0 +1,23 @@
+from pptx import Presentation
+from pptx.util import Inches, Pt
+from pptx.dml.color import RGBColor
+
+prs = Presentation()
+
+# Титульный слайд
+slide_layout = prs.slide_layouts[0]
+slide = prs.slides.add_slide(slide_layout)
+title = slide.shapes.title
+subtitle = slide.placeholders[1]
+title.text = "Моя презентация"
+subtitle.text = "Создана автоматически на Python"
+
+# Слайд с контентом
+slide_layout = prs.slide_layouts[1]
+slide = prs.slides.add_slide(slide_layout)
+title = slide.shapes.title
+content = slide.placeholders[1]
+title.text = "Автоматизация PowerPoint"
+content.text = "• Легко создавать\n• Безопасно запускать\n• Быстрый результат"
+
+prs.save('presentation.pptx')

@@ -1,0 +1,43 @@
+.CodeMirror {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 14px;
+  height: auto;
+  min-height: 250px;
+}
+
+.CodeMirror.collapsed-mode {
+  height: 350px !important;
+}
+
+.CodeMirror.collapsed-mode .CodeMirror-scroll {
+  overflow: hidden !important; /* Hide scrollbar when collapsed */
+}
+
+.CodeMirror.expanded-mode {
+  height: 65vh !important;
+}
+
+.CodeMirror.expanded-mode .CodeMirror-scroll {
+  overflow-y: auto !important; /* Ensure scrollbar appears when expanded */
+  padding-bottom: 40px; /* Give space for the bottom button */
+}
+
+.loader {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3182ce;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
